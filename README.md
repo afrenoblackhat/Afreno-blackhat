@@ -23,7 +23,6 @@ bash install.sh
 python afreno.py
 ```
 
-Ganti `USERNAME` dengan username GitHub milikmu.
 
 ## Catatan penggunaan
 Gunakan fitur pemindaian hanya pada perangkat, server, atau jaringan milik sendiri atau yang secara jelas mengizinkan pengujian. Hasil pemindaian port dapat dipengaruhi firewall, NAT, dan konfigurasi jaringan. Network Scanner pada versi ini hanya memeriksa TCP port 80; perangkat yang tidak membuka port tersebut tidak akan muncul.
